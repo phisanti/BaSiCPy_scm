@@ -161,3 +161,23 @@ package-lock.json
 misc_notebooks/wsi_conditions_df.csv
 misc_notebooks/wsi_darkfields.npy
 misc_notebooks/wsi_flatfields.npy
+
+# BaSiCPy scipy upgrade testing
+experiments/
+experiments/oldbasicpy/
+experiments/newbasicpy/
+experiments/unpinned_scipy15/
+experiments/*.png
+experiments/*.json
+data/imgs/
+*.tif
+*.tiff
+# Conda environments
+devbasicpy/
+oldbasicpy/
+testbasicpy_scipy15/
+
+# IDE files
+*.swp
+*.swo
+*~
